@@ -6,11 +6,11 @@ My employees and I are very respectful and you should be too.
 This section is for Employee Applications.
 You can apply for:
 
-Administrator 
+Administrator or 
 Moderator
 
 Thanks for reading this, to join our discord, go to bit.ly/chatchat227
 
 Thanks,
--33133733a, Founder of ChatChat
+-33133733a, Founder of ChatChat.                
 -hobofood, Co-Founder of ChatChat
